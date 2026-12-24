@@ -2,7 +2,6 @@ package name.modid;
 
 import net.minecraft.references.BlockItemId;
 import net.minecraft.resources.Identifier;
-import net.minecraft.world.level.block.state.properties.WoodType;
 
 public class ModBlockItemIds {
     public static final BlockItemId CEDAR_DOOR = create("cedar_door");

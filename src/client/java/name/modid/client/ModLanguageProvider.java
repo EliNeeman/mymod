@@ -4,6 +4,7 @@ import name.modid.ModBlocks;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import net.minecraft.core.HolderLookup;
+import org.jspecify.annotations.NonNull;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -13,7 +14,7 @@ public class ModLanguageProvider extends FabricLanguageProvider {
     }
 
     @Override
-    public void generateTranslations(HolderLookup.Provider registryLookup, TranslationBuilder translationBuilder) {
+    public void generateTranslations(HolderLookup.@NonNull Provider registryLookup, TranslationBuilder translationBuilder) {
         translationBuilder.add(ModBlocks.CEDAR_PLANKS,"Cedar Planks");
         translationBuilder.add(ModBlocks.CEDAR_SLAB,"Cedar Slab");
         translationBuilder.add(ModBlocks.CEDAR_STAIRS,"Cedar Stairs");
