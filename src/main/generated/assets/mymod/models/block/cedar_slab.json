@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "mymod:block/cedar_planks",
+    "side": "mymod:block/cedar_planks",
+    "top": "mymod:block/cedar_planks"
+  }
+}

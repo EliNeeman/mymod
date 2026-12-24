@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mymod:block/cedar_slab"
+    },
+    "type=double": {
+      "model": "mymod:block/cedar_planks"
+    },
+    "type=top": {
+      "model": "mymod:block/cedar_slab_top"
+    }
+  }
+}

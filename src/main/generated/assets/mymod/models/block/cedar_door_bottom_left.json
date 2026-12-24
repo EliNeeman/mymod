@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "textures": {
+    "bottom": "mymod:block/cedar_door_bottom",
+    "top": "mymod:block/cedar_door_top"
+  }
+}
